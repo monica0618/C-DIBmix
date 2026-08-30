@@ -125,5 +125,6 @@ not a wrapper around the R package.
 
 ## License
 
-DIBmix's original R implementation (IBclust) is licensed
-under GPL-3.
+GPL-3.0-or-later (see `LICENSE`), matching the license of DIBmix's original R
+implementation, [IBclust](https://cran.r-project.org/package=IBclust), since
+this code is a faithful algorithmic port of it.
